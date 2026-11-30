@@ -61,7 +61,7 @@ Guide's firmware V1.1.9 for the TE210MS has two bugs in the zeroing menu. On a m
 - **Fix Zeroing Menu Bug.** The zeroing distance can get stuck while you edit it: a long press does not end the edit. With the fix, a long press ends the edit.
 - **Fix Zeroing Settings Resetting Bug.** The monocular can overwrite your saved zero by itself: after a restart, the cross is in the lower-left corner and the distance shows 0 m. With the fix, the monocular keeps the zero you saved. Always confirm your zero in the menu.
 
-The fixes go on as the last step of turning the reticle on, then the monocular restarts once. The app keeps a backup and only changes a monocular whose software is exactly the version the fixes are made for.
+The fixes go on as the last step of turning the reticle on, then the monocular restarts once.
 
 - To change the fixes later without touching the reticle, press **Change camera fixes** on step 3.
 - Turning the reticle off asks **Remove camera fixes** (on by default).
