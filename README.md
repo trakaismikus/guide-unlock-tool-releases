@@ -81,7 +81,7 @@ Nothing on the monocular is changed or deleted.
 
 ### Firmware
 
-Installs an official Guide firmware update on the monocular, through the monocular's own update function.
+Download the official Guide firmware and update the monocular straight from your computer, without the Guide app.
 
 1. Join the monocular's Wi-Fi and open **Firmware**, so the app knows the monocular and the firmware it runs now.
 2. Pick the update. Either rejoin your normal Wi-Fi, press **Download latest from Guide**, then **Download**, and join the monocular's Wi-Fi again. Or press **Choose a file…** for an `.img` file you already have. Guide only offers its latest version.
