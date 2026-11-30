@@ -2,16 +2,16 @@
 
 ![Guide Reticle Unlock Tool: the app window next to a Guide monocular showing its reticle and zeroing menu](docs/title.png)
 
-A small app for Windows and Mac by TRIDOS.DESIGN that turns the **reticle and zeroing menu** on or off on a Guide thermal monocular. One licence key unlocks one monocular, permanently. It also saves the monocular's **photos and videos** to your computer over Wi-Fi, free.
+A small app for Windows and Mac by TRIDOS.DESIGN that turns the **reticle and zeroing menu** on or off on a Guide thermal monocular. One licence key unlocks one monocular, permanently. It also saves the monocular's **photos and videos** to your computer over Wi-Fi, and installs official Guide **firmware updates**, both free.
 
-**[Download for Windows](https://github.com/trakaismikus/guide-unlock-tool-releases/releases/latest/download/GuideUnlockTool-setup.exe)** · **[Download for Mac](https://github.com/trakaismikus/guide-unlock-tool-releases/releases/latest/download/GuideUnlockTool-mac.dmg)** · [All versions](https://github.com/trakaismikus/guide-unlock-tool-releases/releases) · [Buy a licence key](https://tridos.design/products/guide-reticle-unlock-tool-license)
+**[Download for Windows](https://github.com/trakaismikus/guide-unlock-tool-releases/releases/latest/download/GuideUnlockTool-setup.exe)** · **[Download for Mac](https://github.com/trakaismikus/guide-unlock-tool-releases/releases/latest/download/GuideUnlockTool-mac.dmg)** · [All versions](https://github.com/trakaismikus/guide-unlock-tool-releases/releases) · [What's new](https://github.com/trakaismikus/guide-unlock-tool-releases/releases/latest) · [Buy a licence key](https://tridos.design/products/guide-reticle-unlock-tool-license)
 
 ## What you need
 
 - A Windows PC: Windows 10 (version 1803 or newer) or Windows 11, 64-bit, with Wi-Fi.
 - Or a Mac: macOS 13 Ventura or newer, Apple Silicon or Intel, with Wi-Fi.
 - About 15 MB of disk space. Nothing else to install.
-- A Guide thermal monocular with Wi-Fi, from the ZG40 family (TE211, TE211M, TE411, TE421, TQ630L and their variants). The app checks the model when it connects. A model and firmware pair we have not confirmed yet gets a red warning and can still continue.
+- A Guide thermal monocular with Wi-Fi, from the ZG40 family (TE210MS, TE211, TE211M, TE411, TE421, TQ630L and their variants). The app checks the model when it connects. A model and firmware pair we have not confirmed yet gets a red warning and can still continue.
 - A licence key. Buy one at [tridos.design](https://tridos.design/products/guide-reticle-unlock-tool-license). It arrives by email. Monoculars bought from TRIDOS have a free licence included; the app finds it by itself.
 
 ## Install
@@ -32,7 +32,7 @@ A small app for Windows and Mac by TRIDOS.DESIGN that turns the **reticle and ze
 
 ## How to use it
 
-The app has three numbered steps, a Media tab and a Restore tab. It never changes your computer's network settings; you join the Wi-Fi networks yourself. The app shows how, for Windows and for Mac.
+The app opens on three tools: **Reticle**, **Media** and **Firmware**. Click one to start. After that, the **☰** button top left switches between them. Reticle has three numbered steps and a Restore tab. The app never changes your computer's network settings; you join the Wi-Fi networks yourself. The app shows how, for Windows and for Mac.
 
 ### 1. Backup
 
@@ -54,19 +54,43 @@ The app has three numbered steps, a Media tab and a Restore tab. It never change
 
 The same button turns it **off** again later. The key stays valid.
 
+#### Camera fixes (TE210MS with firmware V1.1.9)
+
+Guide's firmware V1.1.9 for the TE210MS has two bugs in the zeroing menu. On a monocular with exactly this firmware, step 3 shows two switches under **Camera fixes**, both on:
+
+- **Fix Zeroing Menu Bug.** The zeroing distance can get stuck while you edit it: a long press does not end the edit. With the fix, a long press ends the edit.
+- **Fix Zeroing Settings Resetting Bug.** The monocular can overwrite your saved zero by itself: after a restart, the cross is in the lower-left corner and the distance shows 0 m. With the fix, the monocular keeps the zero you saved. Always confirm your zero in the menu.
+
+The fixes go on as the last step of turning the reticle on, then the monocular restarts once. The app keeps a backup and only changes a monocular whose software is exactly the version the fixes are made for.
+
+- To change the fixes later without touching the reticle, press **Change camera fixes** on step 3.
+- Turning the reticle off asks **Remove camera fixes** (on by default).
+- **Restore** always removes the fixes too.
+
+Other models and other firmware versions see no switches; nothing changes for them.
+
 ### Media
 
 Saves the monocular's photos and videos to your computer, straight over its Wi-Fi. No cable, no SD card reader, no licence needed.
 
-1. Join the monocular's Wi-Fi and open the **Media** tab. Every photo and video on the monocular is shown, newest first.
+1. Join the monocular's Wi-Fi and open **Media**. Every photo and video on the monocular is shown, newest first.
 2. Click a picture to preview it. Videos play straight from the monocular; nothing is saved until you download.
 3. Select files (or **Select all**) and press **Download**. The bar at the bottom shows the progress and the time left. Files go to your Downloads folder; **Change** picks another folder. A file already saved is skipped, never overwritten.
 
 Nothing on the monocular is changed or deleted.
 
+### Firmware
+
+Installs an official Guide firmware update on the monocular, through the monocular's own update function.
+
+1. Join the monocular's Wi-Fi and open **Firmware**, so the app knows the monocular and the firmware it runs now.
+2. Pick the update. Either rejoin your normal Wi-Fi, press **Download latest from Guide**, then **Download**, and join the monocular's Wi-Fi again. Or press **Choose a file…** for an `.img` file you already have. Guide only offers its latest version.
+3. The app checks the file. Firmware for another model is refused. A file the app does not know, or a version that is not newer, needs a tick to confirm. Guide does not support going back to an older version.
+4. Press **Install**. When the file is sent, the monocular's screen asks **"Ready to update?"**. Press **✓** on the monocular. It installs by itself; all in all about 15 minutes. Do not turn it off meanwhile.
+
 ### Restore
 
-Puts the monocular back to the settings it had the first time the app saw it. Connect the monocular on its Wi-Fi and open the tab. If the original backup is on this computer, the screen shows when it was taken and offers **Restore original settings**. If it is not, go online on your normal Wi-Fi for a moment first; the app fetches it.
+Puts the monocular back to the settings it had the first time the app saw it. Connect the monocular on its Wi-Fi and open the tab. If the original backup is on this computer, the screen shows when it was taken and offers **Restore original settings**. A restore also removes any camera fixes. If it is not, go online on your normal Wi-Fi for a moment first; the app fetches it.
 
 ## Good to know
 
